@@ -1,16 +1,7 @@
-# Core dependencies
-openai>=1.0.0
-pydantic>=2.0.0
-python-dotenv
-
-# LangChain dependencies (optimized for ReAct agent)
-langchain>=0.3.0
-langchain-openai>=0.2.0
-langchain-core>=0.3.0
-langchain-community>=0.3.0
-
-# HTTP and data processing
-requests>=2.31.0
-beautifulsoup4>=4.12.0
-lxml>=4.9.0
-urllib3>=2.0.0
+langchain>=0.3.15,<0.4.0
+langchain-core>=0.3.15,<0.4.0
+langchain-openai>=0.2.10,<0.3.0
+pydantic>=2.8.0,<2.11.0
+aiohttp==3.9.0
+python-dotenv==1.0.0
+openai>=1.40.0,<2.0.0
